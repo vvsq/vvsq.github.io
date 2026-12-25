@@ -1,0 +1,80 @@
+# Site settings
+title: "vvsq's Blog"
+SEOTitle: "vvsq's Blog_记录学习与生活"
+email: 3321019568@qq.com
+description: "记录学习与生活"
+keyword: "博客,笔记,技术"
+url: "https://vvsq.github.io"
+baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
+
+# Publish posts or collection documents with a future date.
+future: true
+
+# SNS settings（下面用不到的账号整行删掉即可）
+RSS: false
+wechat: false
+github_username: vvsq
+#qq_username: 10000
+#weibo_username: yourname
+#zhihu_username: yourname
+#twitter_username: yourname
+#facebook_username: yourname
+#telegram_username: yourname
+#linkedin_username: yourname
+
+# Build settings
+highlighter: rouge
+permalink: pretty
+paginate: 10 # 首页每页显示的文章数
+anchorjs: true
+# If you have timezone issue (e.g. #68) in China, uncomment to use this:
+#timezone: CN
+
+# Gems
+plugins: [jekyll-paginate]
+
+# Markdown settings
+markdown: kramdown
+kramdown:
+  input: GFM # use Github Flavored Markdown !important
+  syntax_highlighter_opts:
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+# Disqus settings（没有 Disqus 账号就保持注释；有就填 shortname）
+# disqus_username: your_disqus_shortname
+
+# Netease settings
+netease_comment: false
+
+# Analytics settings
+# Baidu Analytics
+# ba_track_id: [your track id]
+
+# Google Analytics
+# ga_track_id: "G-XXXXXXXXXX" # Format: UA-xxxxxx-xx
+# ga_domain: yourdomain.com
+
+# Sidebar settings
+sidebar: true # whether or not using Sidebar.
+sidebar-about-description: "记录学习与生活"
+sidebar-avatar: /img/avatar.jpg # 头像图片
+
+# Featured Tags
+featured-tags: true # whether or not using Feature-Tags
+featured-condition-size: 1 # A tag will be featured if the size of it is more than this condition value
+
+# Progressive Web Apps
+chrome-tab-theme-color: "#000000"
+
+# MathJax rendering for layout:page (e.g. post preview)
+page-mathjax: false
+
+# Friends（友情链接，按下面格式加好再取消注释）
+# friends:
+#   [
+#     { title: "某某的博客", href: "https://example.com" },
+#   ]
