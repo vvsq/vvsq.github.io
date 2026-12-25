@@ -1,5 +1,6 @@
 Hi, welcome to my blog.
 
-I write about things I learn and tinker with. More posts are coming.
+Hello, I am vvsq, a cybersecurity learner specializing in reverse engineering.
 
-> Edit this text in `_includes/about/en.md`.
+This is where I record my notes and insights from learning and tinkering, with content continuously updated.
+

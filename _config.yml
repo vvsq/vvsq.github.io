@@ -1,8 +1,8 @@
 # Site settings
 title: "vvsq's Blog"
-SEOTitle: "vvsq's Blog_记录学习与生活"
+SEOTitle: "vvsq's Blog_持续探索"
 email: 3321019568@qq.com
-description: "记录学习与生活"
+description: "学无止境"
 keyword: "博客,笔记,技术"
 url: "https://vvsq.github.io"
 baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
